@@ -11,7 +11,7 @@ print(on different lines)
 ### Variables
 This example will show you how to use and define variables. 
 ```
-var(variable=1) If you want an integer don't put any spaces on the right of the equals sign.
+var(variable=1)
 var(variables can=have spaces)
 print(!variables can) Use the ! before the variable name to use it
 ```
